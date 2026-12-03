@@ -8,11 +8,11 @@ React y Vite se comunican mediante REST con un API Gateway de Spring Cloud. Los 
 
 | Componente | Puerto | Versión validada |
 |---|---:|---|
-| Frontend React | 5173 | [Frontend](https://github.com/RadioJugoseo-Proyecto/RadioJugoseo-Frontend/tree/feature/integracion-tienda) |
-| API Gateway | 8080 | [Gateway](https://github.com/RadioJugoseo-Proyecto/RadioJugoseo-API-Gateway/tree/feature/integracion-tienda) |
-| Usuarios y roles | 8081 | [Usuarios](https://github.com/RadioJugoseo-Proyecto/microservicio-usuarios/tree/feature/testing-usuarios) |
-| Programas y transmisiones | 8082 | [Programas](https://github.com/RadioJugoseo-Proyecto/MicroServicio-Programas/tree/feature/catalogo-programas-completo) |
-| Tienda | 8083 | [Tienda](https://github.com/RadioJugoseo-Proyecto/microservicio-tienda/tree/feature/integracion-tienda-completa) |
+| Frontend React | 5173 | [Frontend](https://github.com/RadioJugoseo-Proyecto/RadioJugoseo-Frontend/tree/main) |
+| API Gateway | 8080 | [Gateway](https://github.com/RadioJugoseo-Proyecto/RadioJugoseo-API-Gateway/tree/main) |
+| Usuarios y roles | 8081 | [Usuarios](https://github.com/RadioJugoseo-Proyecto/microservicio-usuarios/tree/main) |
+| Programas y transmisiones | 8082 | [Programas](https://github.com/RadioJugoseo-Proyecto/MicroServicio-Programas/tree/main) |
+| Tienda | 8083 | [Tienda](https://github.com/RadioJugoseo-Proyecto/microservicio-tienda/tree/main) |
 
 ## Funcionalidades
 
@@ -42,9 +42,9 @@ Consultar el README de cada módulo. Ejecutar MySQL, los tres microservicios, el
 
 ## Estado
 
-Implementación y regresión funcional completadas dentro del alcance académico. Las versiones validadas están publicadas en ramas de trabajo; la integración definitiva en main está pendiente de revisión.
+Implementación y regresión funcional completadas dentro del alcance académico. Los cinco módulos están integrados en `main` mediante merge commits; las ramas de trabajo y el historial se conservan. El contenido de cada versión integrada coincide con el código validado.
 
-### Pull Requests finales
+### Pull Requests finales fusionados
 
 - [microservicio-usuarios](https://github.com/RadioJugoseo-Proyecto/microservicio-usuarios/pull/2)
 - [MicroServicio-Programas](https://github.com/RadioJugoseo-Proyecto/MicroServicio-Programas/pull/2)
